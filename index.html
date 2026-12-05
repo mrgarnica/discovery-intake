@@ -1043,9 +1043,11 @@
     }
     form.style.display = 'none';
     document.getElementById('heroSection').style.display = 'none';
+    var pbar = document.getElementById('prefillBar'); if (pbar) { pbar.style.display = 'none'; pbar.hidden = true; }
     var icol = document.getElementById('indexCol'); if (icol) icol.style.display = 'none';
     var inav = document.getElementById('indexNav'); if (inav) inav.style.display = 'none';
     var mnav = document.getElementById('mobileNav'); if (mnav) mnav.style.display = 'none';
+    var layoutEl = document.querySelector('.layout'); if (layoutEl) layoutEl.style.gridTemplateColumns = 'minmax(0,760px)';
     alertBox.classList.remove('show');
     thanksView.classList.add('show');
     progressBar.style.width = "100%";
