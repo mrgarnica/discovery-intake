@@ -1689,8 +1689,12 @@
   //   Other answers use <name>Other params, e.g. &goalOther=...&mustOther=...
   // Aliases business_name/company, full_name/contact, site/url also work.
   // Prefill never overwrites an answer already typed or restored from a
-  // saved draft — it only fills blanks — and prefilled values autosave
-  // with the rest of the draft, so they survive if the link is reopened
+  // A link's parameters override the saved draft: the prefill runs on
+  // page load, right after the draft restores and before anyone types,
+  // so every value it replaces came from the draft, never from fresh
+  // typing. That keeps a stale draft (e.g. an old test name) from
+  // blocking a new link, while prefilled values still autosave with
+  // the rest of the draft, so they survive if the link is reopened
   // without the parameters.
   var form = document.getElementById('intakeForm');
   if (!form) return;
@@ -1744,7 +1748,7 @@
   var filledCount = 0;
   var filledBusiness = '';
 
-  // Text inputs & textareas — fill only when currently empty.
+  // Text inputs & textareas — the link's value wins over the draft.
   var textMap = [
     { names: ['business','business_name','businessName','company','biz'], id: 'f-business' },
     { names: ['name','full_name','fullName','contact','contact_name'], id: 'f-name' },
@@ -1772,14 +1776,14 @@
     var v = paramFor(item.names);
     if (!v) return;
     var el = document.getElementById(item.id);
-    if (!el || String(el.value || '').trim() !== '') return;
+    if (!el) return;
     el.value = v;
     filledCount++;
     if (item.id === 'f-business') filledBusiness = v;
   });
 
-  // Radios — set only when the group has nothing selected yet, matching
-  // the option value exactly or case-insensitively.
+  // Radios — the link's value wins over the draft, matching the option
+  // value exactly or case-insensitively.
   var radioMap = [
     { names: ['businessType','business_type'], name: 'businessType' },
     { names: ['goal'], name: 'goal' },
@@ -1793,7 +1797,6 @@
   radioMap.forEach(function(item){
     var v = paramFor(item.names);
     if (!v) return;
-    if (form.querySelector('input[name="' + item.name + '"]:checked')) return;
     var inputs = form.querySelectorAll('input[name="' + item.name + '"]');
     for (var i = 0; i < inputs.length; i++) {
       if (inputs[i].value === v || sameValue(inputs[i].value, v)) {
