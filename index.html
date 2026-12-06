@@ -616,14 +616,14 @@
 
   <!-- HERO -->
   <section class="hero" id="heroSection">
-    <span class="tag tag-accent"><i></i> Before we meet · Thursday, Dec 10</span>
+    <span class="tag tag-accent"><i></i> Before we meet</span>
     <h1>Tell me about your business <em>before</em> we sit down.</h1>
     <p class="lede">This quick intake helps me come to our discovery meeting already knowing your goals, your customers, and what you need — so we spend our time together on decisions, not basics. <strong>Takes about 5 minutes.</strong></p>
 
     <div class="how" aria-label="How this works">
       <div class="how-item"><span class="how-num" aria-hidden="true">1</span><div class="how-body"><div class="how-title">Fill this out</div><p class="how-desc">Answer what you can — rough is fine.</p></div></div>
-      <div class="how-item"><span class="how-num" aria-hidden="true">2</span><div class="how-body"><div class="how-title">I review it</div><p class="how-desc">I read everything before Thursday.</p></div></div>
-      <div class="how-item"><span class="how-num" aria-hidden="true">3</span><div class="how-body"><div class="how-title">We meet focused</div><p class="how-desc">Thursday, December 10 at Miss Loves Cafe, Corona (1655 E 6th St B-1) — exact time to be confirmed; I'll message you to lock it in. You get a summary + clear next steps after. <a href="https://www.google.com/maps/search/?api=1&query=Miss+Loves+Cafe+1655+E+6th+St+B-1+Corona+CA+92879" target="_blank" rel="noopener">Get directions</a></p></div></div>
+      <div class="how-item"><span class="how-num" aria-hidden="true">2</span><div class="how-body"><div class="how-title">I review it</div><p class="how-desc">I read everything before we meet.</p></div></div>
+      <div class="how-item"><span class="how-num" aria-hidden="true">3</span><div class="how-body"><div class="how-title">We meet focused</div><p class="how-desc">We meet at a time that works for both of us — I'll message you to lock it in. You get a summary + clear next steps after.</p></div></div>
     </div>
   </section>
 
@@ -687,16 +687,43 @@
           <p>In your own words — no polished pitch needed.</p>
         </div>
       </div>
+      <div class="field" data-required-group="businessType">
+        <span class="field-label" id="businessType-label">What kind of business is this? <span class="req">*</span></span>
+        <div class="choices single" role="radiogroup" aria-labelledby="businessType-label" style="margin-top:8px">
+          <label class="choice"><input type="radio" name="businessType" value="Med spa / aesthetics"><span>Med spa / aesthetics</span></label>
+          <label class="choice"><input type="radio" name="businessType" value="Hair salon / barber"><span>Hair salon / barber</span></label>
+          <label class="choice"><input type="radio" name="businessType" value="Restaurant / cafe"><span>Restaurant / cafe</span></label>
+          <label class="choice"><input type="radio" name="businessType" value="Fitness / wellness"><span>Fitness / wellness</span></label>
+          <label class="choice"><input type="radio" name="businessType" value="Retail / shop"><span>Retail / shop</span></label>
+          <label class="choice"><input type="radio" name="businessType" value="Professional services"><span>Professional services</span></label>
+          <label class="choice"><input type="radio" name="businessType" value="Other"><span>Other</span></label>
+        </div>
+        <div class="field other-field" id="other-businessType" hidden>
+          <input type="text" id="f-businessType-other" name="businessTypeOther" placeholder="e.g. what kind of business?">
+        </div>
+        <div class="field-error">Pick the closest fit — Other is fine.</div>
+      </div>
       <div class="field" data-required>
         <label class="field-label" for="f-what">What does your business do? <span class="req">*</span></label>
         <textarea id="f-what" name="what" placeholder="What you offer, who you serve, and what makes you different…" required></textarea>
         <div class="field-error">A sentence or two is plenty — just tell me what you do.</div>
       </div>
-      <div class="field" data-required>
-        <label class="field-label" for="f-goal">What is the main goal for this project? <span class="req">*</span></label>
-        <textarea id="f-goal" name="goal" class="short" placeholder="e.g. More bookings, look more established, sell online, replace a site that isn't working…" required></textarea>
+      <div class="field" data-required-group="goal">
+        <span class="field-label" id="goal-label">What is the main goal for this project? <span class="req">*</span></span>
+        <div class="choices single" role="radiogroup" aria-labelledby="goal-label" style="margin-top:8px">
+          <label class="choice"><input type="radio" name="goal" value="More bookings / appointments"><span>More bookings / appointments</span></label>
+          <label class="choice"><input type="radio" name="goal" value="More sales online"><span>More sales online</span></label>
+          <label class="choice"><input type="radio" name="goal" value="Look more established / professional"><span>Look more established / professional</span></label>
+          <label class="choice"><input type="radio" name="goal" value="Replace a site that isn't working"><span>Replace a site that isn't working</span></label>
+          <label class="choice"><input type="radio" name="goal" value="More calls / inquiries"><span>More calls / inquiries</span></label>
+          <label class="choice"><input type="radio" name="goal" value="Other"><span>Other</span></label>
+        </div>
+        <div class="field other-field" id="other-goal" hidden>
+          <input type="text" id="f-goal-other" name="goalOther" placeholder="e.g. what's the goal?">
+        </div>
         <div class="field-error">What's the one outcome that would make this worth it?</div>
       </div>
+
     </section>
 
     <!-- 03 Your customers -->
@@ -709,14 +736,39 @@
         </div>
       </div>
       <div class="field" data-required>
-        <label class="field-label" for="f-customer">Who is your ideal customer, and how do they usually find you? <span class="req">*</span></label>
-        <textarea id="f-customer" name="customer" placeholder="e.g. Local families who find us on Instagram and Google, mostly word of mouth…" required></textarea>
-        <div class="field-error">Tell me who they are and how they find you today.</div>
+        <label class="field-label" for="f-customer">Who is your ideal customer? <span class="req">*</span></label>
+        <textarea id="f-customer" name="customer" placeholder="e.g. Local families, young professionals, other med spas…" required></textarea>
+        <div class="field-error">Tell me who they are in a sentence or two.</div>
       </div>
       <div class="field">
-        <label class="field-label" for="f-action">What is the one action you most want visitors to take? <span class="optional">(optional)</span></label>
-        <input type="text" id="f-action" name="action" placeholder="e.g. Book an appointment, call us, request a quote, order online">
+        <span class="field-label" id="findYou-label">How do they usually find you? <span class="optional">Check all that apply</span></span>
+        <div class="choices" role="group" aria-labelledby="findYou-label" style="margin-top:8px">
+          <label class="choice"><input type="checkbox" name="findYou" value="Google search"><span>Google search</span></label>
+          <label class="choice"><input type="checkbox" name="findYou" value="Instagram / social media"><span>Instagram / social media</span></label>
+          <label class="choice"><input type="checkbox" name="findYou" value="Referrals / word of mouth"><span>Referrals / word of mouth</span></label>
+          <label class="choice"><input type="checkbox" name="findYou" value="Walk-ins"><span>Walk-ins</span></label>
+          <label class="choice"><input type="checkbox" name="findYou" value="Yelp / Google profile"><span>Yelp / Google profile</span></label>
+          <label class="choice"><input type="checkbox" name="findYou" value="Other"><span>Other</span></label>
+        </div>
+        <div class="field other-field" id="other-findYou" hidden>
+          <input type="text" id="f-findYou-other" name="findYouOther" placeholder="e.g. where else?">
+        </div>
       </div>
+      <div class="field">
+        <span class="field-label" id="action-label">What is the one action you most want visitors to take? <span class="optional">(optional)</span></span>
+        <div class="choices single" role="radiogroup" aria-labelledby="action-label" style="margin-top:8px">
+          <label class="choice"><input type="radio" name="action" value="Book an appointment"><span>Book an appointment</span></label>
+          <label class="choice"><input type="radio" name="action" value="Call or message"><span>Call or message</span></label>
+          <label class="choice"><input type="radio" name="action" value="Buy online / place an order"><span>Buy online / place an order</span></label>
+          <label class="choice"><input type="radio" name="action" value="Fill out a contact form"><span>Fill out a contact form</span></label>
+          <label class="choice"><input type="radio" name="action" value="Visit in person"><span>Visit in person</span></label>
+          <label class="choice"><input type="radio" name="action" value="Other"><span>Other</span></label>
+        </div>
+        <div class="field other-field" id="other-action" hidden>
+          <input type="text" id="f-action-other" name="actionOther" placeholder="e.g. what should they do?">
+        </div>
+      </div>
+
     </section>
 
     <!-- 04 What you need -->
@@ -725,7 +777,7 @@
         <div class="section-num">04</div>
         <div>
           <h2 id="s4-title">What you need</h2>
-          <p>Check everything you're considering — we’ll prioritize together on Thursday.</p>
+          <p>Check everything you're considering — we’ll prioritize together when we meet.</p>
         </div>
       </div>
       <div class="field" data-required-group="need">
@@ -746,16 +798,41 @@
       <div class="field followup" id="followup-redesign" hidden>
         <div class="followup-tag"><i aria-hidden="true"></i><span>Follow-up · You picked a redesign</span></div>
         <div class="field">
-          <label class="field-label" for="f-redesign-why">What's not working about your current site? <span class="optional">(optional)</span></label>
-          <textarea id="f-redesign-why" name="redesignWhy" class="short" placeholder="e.g. Looks dated, hard to update, no one finds us on Google, bookings are a pain…"></textarea>
+          <span class="field-label" id="redesignWhy-label">What's not working about your current site? <span class="optional">Check all that apply</span></span>
+          <div class="choices" role="group" aria-labelledby="redesignWhy-label">
+            <label class="choice"><input type="checkbox" name="redesignWhy" value="Looks outdated"><span>Looks outdated</span></label>
+            <label class="choice"><input type="checkbox" name="redesignWhy" value="Hard to use on phones"><span>Hard to use on phones</span></label>
+            <label class="choice"><input type="checkbox" name="redesignWhy" value="Doesn't bring in bookings / sales"><span>Doesn't bring in bookings / sales</span></label>
+            <label class="choice"><input type="checkbox" name="redesignWhy" value="Slow or broken"><span>Slow or broken</span></label>
+            <label class="choice"><input type="checkbox" name="redesignWhy" value="Can't update it myself"><span>Can't update it myself</span></label>
+            <label class="choice"><input type="checkbox" name="redesignWhy" value="Other"><span>Other</span></label>
+          </div>
+          <div class="field other-field" id="other-redesignWhy" hidden>
+            <input type="text" id="f-redesignWhy-other" name="redesignWhyOther" placeholder="e.g. what else isn't working?">
+          </div>
         </div>
+
       </div>
       <div class="field followup" id="followup-booking" hidden>
         <div class="followup-tag"><i aria-hidden="true"></i><span>Follow-up · You picked booking / ordering</span></div>
         <div class="field">
-          <label class="field-label" for="f-booking-detail">What should visitors be able to book or buy — and how do you handle that today? <span class="optional">(optional)</span></label>
+          <span class="field-label" id="bookingWhat-label">What should visitors be able to book or buy? <span class="optional">Check all that apply</span></span>
+          <div class="choices" role="group" aria-labelledby="bookingWhat-label">
+            <label class="choice"><input type="checkbox" name="bookingWhat" value="Appointments"><span>Appointments</span></label>
+            <label class="choice"><input type="checkbox" name="bookingWhat" value="Products"><span>Products</span></label>
+            <label class="choice"><input type="checkbox" name="bookingWhat" value="Classes / events"><span>Classes / events</span></label>
+            <label class="choice"><input type="checkbox" name="bookingWhat" value="Consultations"><span>Consultations</span></label>
+            <label class="choice"><input type="checkbox" name="bookingWhat" value="Other"><span>Other</span></label>
+          </div>
+          <div class="field other-field" id="other-bookingWhat" hidden>
+            <input type="text" id="f-bookingWhat-other" name="bookingWhatOther" placeholder="e.g. what else?">
+          </div>
+        </div>
+        <div class="field">
+          <label class="field-label" for="f-booking-detail">How do you handle bookings or orders today? <span class="optional">(optional)</span></label>
           <textarea id="f-booking-detail" name="bookingDetail" class="short" placeholder="e.g. Hair appointments — right now it's all phone calls and DMs. Or: takeout orders, paid by card online…"></textarea>
         </div>
+
       </div>
       <div class="field followup" id="followup-logo" hidden>
         <div class="followup-tag"><i aria-hidden="true"></i><span>Follow-up · You picked logo / brand</span></div>
@@ -772,14 +849,28 @@
         <div class="followup-tag"><i aria-hidden="true"></i><span>Follow-up · You picked something else</span></div>
         <div class="field">
           <label class="field-label" for="f-else-detail">Tell me a little more about what you have in mind. <span class="optional">(optional)</span></label>
-          <input type="text" id="f-else-detail" name="elseDetail" placeholder="A sentence is plenty — we'll dig in on Thursday">
+          <input type="text" id="f-else-detail" name="elseDetail" placeholder="A sentence is plenty — we'll dig in when we meet">
         </div>
       </div>
 
       <div class="field">
-        <label class="field-label" for="f-must">List your must-haves, and any nice-to-haves. <span class="optional">(optional)</span></label>
-        <textarea id="f-must" name="must" class="short" placeholder="Must-have: online booking. Nice-to-have: photo gallery, reviews on the homepage…"></textarea>
+        <span class="field-label" id="must-label">Which of these do you need on the site? <span class="optional">Check all that apply</span></span>
+        <div class="choices" role="group" aria-labelledby="must-label" style="margin-top:8px">
+          <label class="choice"><input type="checkbox" name="must" value="Online booking"><span>Online booking</span></label>
+          <label class="choice"><input type="checkbox" name="must" value="Photo gallery"><span>Photo gallery</span></label>
+          <label class="choice"><input type="checkbox" name="must" value="Services + pricing"><span>Services + pricing</span></label>
+          <label class="choice"><input type="checkbox" name="must" value="Contact form"><span>Contact form</span></label>
+          <label class="choice"><input type="checkbox" name="must" value="Map + directions"><span>Map + directions</span></label>
+          <label class="choice"><input type="checkbox" name="must" value="Instagram feed"><span>Instagram feed</span></label>
+          <label class="choice"><input type="checkbox" name="must" value="Online store"><span>Online store</span></label>
+          <label class="choice"><input type="checkbox" name="must" value="Reviews / testimonials"><span>Reviews / testimonials</span></label>
+          <label class="choice"><input type="checkbox" name="must" value="Other"><span>Other</span></label>
+        </div>
+        <div class="field other-field" id="other-must" hidden>
+          <input type="text" id="f-must-other" name="mustOther" placeholder="e.g. what else do you need?">
+        </div>
       </div>
+
     </section>
 
     <!-- 05 Brand and look -->
@@ -858,13 +949,32 @@
       </div>
       <div class="grid2">
         <div class="field">
-          <label class="field-label" for="f-launch">When would you like to launch? <span class="optional">(optional)</span></label>
-          <input type="text" id="f-launch" name="launch" placeholder="e.g. January, ASAP, no hard date">
+          <span class="field-label" id="launch-label">When would you like to launch? <span class="optional">(optional)</span></span>
+          <div class="choices single" role="radiogroup" aria-labelledby="launch-label" style="margin-top:8px">
+            <label class="choice"><input type="radio" name="launch" value="ASAP — this month"><span>ASAP — this month</span></label>
+            <label class="choice"><input type="radio" name="launch" value="Within 1–2 months"><span>Within 1–2 months</span></label>
+            <label class="choice"><input type="radio" name="launch" value="Within 3 months"><span>Within 3 months</span></label>
+            <label class="choice"><input type="radio" name="launch" value="No rush / flexible"><span>No rush / flexible</span></label>
+            <label class="choice"><input type="radio" name="launch" value="Other"><span>Other</span></label>
+          </div>
+          <div class="field other-field" id="other-launch" hidden>
+            <input type="text" id="f-launch-other" name="launchOther" placeholder="e.g. a specific date">
+          </div>
         </div>
+
         <div class="field">
-          <label class="field-label" for="f-decision">Who makes the final decision? <span class="optional">(optional)</span></label>
-          <input type="text" id="f-decision" name="decision" placeholder="e.g. Just me, me and my partner">
+          <span class="field-label" id="decision-label">Who makes the final decision? <span class="optional">(optional)</span></span>
+          <div class="choices single" role="radiogroup" aria-labelledby="decision-label" style="margin-top:8px">
+            <label class="choice"><input type="radio" name="decision" value="Just me"><span>Just me</span></label>
+            <label class="choice"><input type="radio" name="decision" value="Me + a partner"><span>Me + a partner</span></label>
+            <label class="choice"><input type="radio" name="decision" value="A team / several people"><span>A team / several people</span></label>
+            <label class="choice"><input type="radio" name="decision" value="Other"><span>Other</span></label>
+          </div>
+          <div class="field other-field" id="other-decision" hidden>
+            <input type="text" id="f-decision-other" name="decisionOther" placeholder="e.g. who decides?">
+          </div>
         </div>
+
       </div>
       <div class="field">
         <label class="field-label" for="f-anything">Anything else I should know before we meet? <span class="optional">(optional)</span></label>
@@ -885,7 +995,7 @@
     </div>
 
     <div class="submit-card">
-      <p><strong>Ready?</strong> Your answers go straight to Garnica Designs. I'll review them before Thursday and confirm our meeting time by message.</p>
+      <p><strong>Ready?</strong> Your answers go straight to Garnica Designs. I'll review them before we meet and confirm our meeting time by message.</p>
       <button type="submit" class="btn" id="submitBtn">
         <span id="submitLabel">Send intake →</span>
       </button>
@@ -898,14 +1008,11 @@
     <div class="thanks-card">
       <div class="check" aria-hidden="true">✓</div>
       <h2>You're all set — thank you.</h2>
-      <p id="thanksCopy">Your intake is in. I'll read through it before Thursday, December 10 at Miss Loves Cafe in Corona, and I'll message you to confirm our exact meeting time.</p>
+      <p id="thanksCopy">Your intake is in. I'll read through it before we meet, and I'll message you to confirm our meeting time.</p>
       <div class="next-steps">
-        <div class="next-step"><b>1</b><p><strong>Watch for a confirmation</strong> — I'll confirm the time (the 2:15 slot is still being squared away with lunch).</p></div>
+        <div class="next-step"><b>1</b><p><strong>Watch for a confirmation</strong> — I'll message you to confirm our meeting time.</p></div>
         <div class="next-step"><b>2</b><p><strong>Bring what you have</strong> — logo files, photos, or examples on your phone are plenty. Nothing needs to be perfect.</p></div>
         <div class="next-step"><b>3</b><p><strong>After we meet</strong> — you'll get a short summary and a clear, fixed quote. No obligation.</p></div>
-      </div>
-      <div style="margin-top:var(--space-19); display:flex; gap:var(--space-8); flex-wrap:wrap">
-        <a class="btn btn-secondary" href="https://www.google.com/maps/search/?api=1&query=Miss+Loves+Cafe+1655+E+6th+St+B-1+Corona+CA+92879" target="_blank" rel="noopener" style="text-decoration:none">Get directions to the cafe</a>
       </div>
     </div>
   </div>
@@ -916,7 +1023,7 @@
       <span class="brand-divider" aria-hidden="true"></span>
       <span class="brand-wordmark">Garnica Designs</span>
     </div>
-    <p>Discovery meeting · Thursday, December 10 · Miss Loves Cafe, Corona<br>Questions before Thursday? Just reply to the message that sent you this link.</p>
+    <p>Discovery meeting · Garnica Designs<br>Questions? Just reply to the message that sent you this link.</p>
   </footer>
 </div>
 </div><!-- /.layout -->
@@ -935,15 +1042,23 @@
     email: "entry.1505583289",
     phone: "entry.1753354200",
     website: "entry.969231397",
+    businessType: "entry.667116101",
     what: "entry.1786348234",
     goal: "entry.1141600275",
     customer: "entry.1705046404",
+    findYou: "entry.773847824",
     action: "entry.1581914851",
     need: "entry.1874497060",
+    redesignWhy: "entry.721516330",
+    bookingWhat: "entry.518715669",
+    bookingDetail: "entry.1194405729",
+    elseDetail: "entry.1250458956",
     must: "entry.1098491053",
     links: "entry.1843333110",
     brands: "entry.2002745738",
+    logoDirection: "entry.1726582574",
     contentReady: "entry.717280527",
+    contentHelp: "entry.721325694",
     budget: "entry.498657944",
     launch: "entry.1882449115",
     decision: "entry.613915360",
@@ -969,11 +1084,38 @@
     return out;
   }
 
+  // Submit a radio group to its own Google Form question. "Other" goes as
+  // the __other_option__ sentinel plus the free-text answer.
+  function submitRadio(params, name, entryId){
+    var v = radioVal(name);
+    if (!v) return;
+    if (v === 'Other') {
+      params.append(entryId, '__other_option__');
+      var other = val('f-' + name + '-other');
+      if (other) params.append(entryId + '.other_option_response', other);
+    } else {
+      params.append(entryId, v);
+    }
+  }
+  // Submit a checkbox group: one append per checked value, "Other" as above.
+  function submitChecks(params, name, entryId){
+    var vals = checkboxVals(name);
+    for (var i = 0; i < vals.length; i++) {
+      if (vals[i] === 'Other') {
+        params.append(entryId, '__other_option__');
+        var other = val('f-' + name + '-other');
+        if (other) params.append(entryId + '.other_option_response', other);
+      } else {
+        params.append(entryId, vals[i]);
+      }
+    }
+  }
+
   // Progress = required fields completed / total required
   function updateProgress(){
     var total = 0, done = 0;
     // text required
-    var reqIds = ['f-business','f-name','f-email','f-what','f-goal','f-customer'];
+    var reqIds = ['f-business','f-name','f-email','f-what','f-customer'];
     total += reqIds.length;
     reqIds.forEach(function(id){
       var v = val(id);
@@ -981,6 +1123,10 @@
       if (id === 'f-email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) return;
       done++;
     });
+    total += 1; // businessType group
+    if (radioVal('businessType')) done++;
+    total += 1; // goal group
+    if (radioVal('goal')) done++;
     total += 1; // need group
     if (checkboxVals('need').length > 0) done++;
     var pct = total ? Math.round((done/total)*100) : 0;
@@ -1015,8 +1161,11 @@
     var email = val('f-email');
     if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) fail('f-email'); else pass('f-email');
     if (!val('f-what')) fail('f-what'); else pass('f-what');
-    if (!val('f-goal')) fail('f-goal'); else pass('f-goal');
     if (!val('f-customer')) fail('f-customer'); else pass('f-customer');
+    if (!radioVal('businessType')){ markGroup('businessType', true); ok = false; if(!firstBad) firstBad = form.querySelector('[data-required-group="businessType"]'); }
+    else markGroup('businessType', false);
+    if (!radioVal('goal')){ markGroup('goal', true); ok = false; if(!firstBad) firstBad = form.querySelector('[data-required-group="goal"]'); }
+    else markGroup('goal', false);
     if (checkboxVals('need').length === 0){ markGroup('need', true); ok = false; if(!firstBad) firstBad = form.querySelector('[data-required-group="need"]'); }
     else markGroup('need', false);
 
@@ -1039,7 +1188,7 @@
     var first = name ? name.split(' ')[0] : "";
     if (first) {
       document.getElementById('thanksCopy').textContent =
-        "Thanks, " + first + " — your intake is in. I'll read through it before Thursday, December 10 at Miss Loves Cafe in Corona, and I'll message you to confirm our exact meeting time.";
+        "Thanks, " + first + " — your intake is in. I'll read through it before we meet, and I'll message you to confirm our meeting time.";
     }
     form.style.display = 'none';
     document.getElementById('heroSection').style.display = 'none';
@@ -1073,40 +1222,32 @@
     params.append(ENTRY.email, val('f-email'));
     if (val('f-phone')) params.append(ENTRY.phone, val('f-phone'));
     if (val('f-website')) params.append(ENTRY.website, val('f-website'));
+    submitRadio(params, 'businessType', ENTRY.businessType);
     params.append(ENTRY.what, val('f-what'));
-    params.append(ENTRY.goal, val('f-goal'));
+    submitRadio(params, 'goal', ENTRY.goal);
     params.append(ENTRY.customer, val('f-customer'));
-    if (val('f-action')) params.append(ENTRY.action, val('f-action'));
+    submitChecks(params, 'findYou', ENTRY.findYou);
+    submitRadio(params, 'action', ENTRY.action);
     var needs = checkboxVals('need');
     needs.forEach(function(x){ params.append(ENTRY.need, x); });
-    // Smart follow-ups have no Google Form question of their own, so their
-    // answers ride along inside the mapped free-text fields, labeled — and
-    // only when the answer that triggered them is still selected.
-    var mustParts = [];
-    if (val('f-must')) mustParts.push(val('f-must'));
-    if (needs.indexOf('Website redesign') !== -1 && val('f-redesign-why'))
-      mustParts.push("Follow-up — what's not working about the current site: " + val('f-redesign-why'));
-    if (needs.indexOf('Booking or online ordering') !== -1 && val('f-booking-detail'))
-      mustParts.push("Follow-up — booking/ordering detail: " + val('f-booking-detail'));
-    if (needs.indexOf('Logo / brand identity') !== -1 && radioVal('logoDirection'))
-      mustParts.push("Follow-up — logo direction: " + radioVal('logoDirection'));
-    if (needs.indexOf('Something else') !== -1 && val('f-else-detail'))
-      mustParts.push("Follow-up — something else: " + val('f-else-detail'));
-    if (mustParts.length) params.append(ENTRY.must, mustParts.join("\n"));
+    if (needs.indexOf('Website redesign') !== -1) submitChecks(params, 'redesignWhy', ENTRY.redesignWhy);
+    if (needs.indexOf('Booking or online ordering') !== -1) {
+      submitChecks(params, 'bookingWhat', ENTRY.bookingWhat);
+      if (val('f-booking-detail')) params.append(ENTRY.bookingDetail, val('f-booking-detail'));
+    }
+    if (needs.indexOf('Logo / brand identity') !== -1) submitRadio(params, 'logoDirection', ENTRY.logoDirection);
+    if (needs.indexOf('Something else') !== -1 && val('f-else-detail')) params.append(ENTRY.elseDetail, val('f-else-detail'));
+    submitChecks(params, 'must', ENTRY.must);
     if (val('f-links')) params.append(ENTRY.links, val('f-links'));
     if (val('f-brands')) params.append(ENTRY.brands, val('f-brands'));
     var cr = radioVal('contentReady');
     if (cr) params.append(ENTRY.contentReady, cr);
+    if (cr && cr !== 'Yes, all ready') submitChecks(params, 'contentHelp', ENTRY.contentHelp);
     var bg = radioVal('budget');
     if (bg) params.append(ENTRY.budget, bg);
-    if (val('f-launch')) params.append(ENTRY.launch, val('f-launch'));
-    if (val('f-decision')) params.append(ENTRY.decision, val('f-decision'));
-    var anythingParts = [];
-    if (val('f-anything')) anythingParts.push(val('f-anything'));
-    var contentHelp = checkboxVals('contentHelp');
-    if (cr && cr !== 'Yes, all ready' && contentHelp.length)
-      anythingParts.push("Follow-up — content help needed with: " + contentHelp.join(", "));
-    if (anythingParts.length) params.append(ENTRY.anything, anythingParts.join("\n"));
+    submitRadio(params, 'launch', ENTRY.launch);
+    submitRadio(params, 'decision', ENTRY.decision);
+    if (val('f-anything')) params.append(ENTRY.anything, val('f-anything'));
 
     // Primary: fetch no-cors (standard branded-mask pattern for Google Forms)
     var fetchDone = false;
@@ -1457,6 +1598,10 @@
     var el = form.querySelector('input[name="' + name + '"]:checked');
     return el ? el.value : "";
   }
+  function checkOn(name, value){
+    var el = form.querySelector('input[name="' + name + '"][value="' + value + '"]');
+    return !!(el && el.checked);
+  }
   function toggle(id, show){
     var el = document.getElementById(id);
     if (el) el.hidden = !show;
@@ -1468,6 +1613,16 @@
     toggle('followup-else', needOn('Something else'));
     var cr = radioVal('contentReady');
     toggle('followup-content', !!cr && cr !== 'Yes, all ready');
+    // "Other" free-text inputs: show only while Other is picked in the group.
+    toggle('other-businessType', radioVal('businessType') === 'Other');
+    toggle('other-goal', radioVal('goal') === 'Other');
+    toggle('other-action', radioVal('action') === 'Other');
+    toggle('other-launch', radioVal('launch') === 'Other');
+    toggle('other-decision', radioVal('decision') === 'Other');
+    toggle('other-findYou', checkOn('findYou', 'Other'));
+    toggle('other-redesignWhy', checkOn('redesignWhy', 'Other'));
+    toggle('other-bookingWhat', checkOn('bookingWhat', 'Other'));
+    toggle('other-must', checkOn('must', 'Other'));
   }
   form.addEventListener('change', syncFollowups);
   form.addEventListener('input', syncFollowups);
@@ -1480,13 +1635,16 @@
   // Prefill links: read answers from the page URL's query string and fill
   // any field that is still empty, e.g.
   //   ?business=Bloom%20Studio&name=Alex%20Rivera&email=alex%40bloom.com
-  //   &phone=&website=&what=&goal=&customer=&action=
-  //   &need=New%20website&need=Logo%20%2F%20brand%20identity
+  //   &phone=&website=&businessType=Med%20spa%20%2F%20aesthetics&what=
+  //   &goal=More%20bookings%20%2F%20appointments&customer=&findYou=Google%20search
+  //   &action=Book%20an%20appointment&need=New%20website&need=Logo%20%2F%20brand%20identity
   //     (or &need=New+website,Logo+%2F+brand+identity)
-  //   &must=&links=&brands=&contentReady=Some%20of%20it
-  //   &budget=%241%2C000%20%E2%80%93%20%242%2C500&launch=&decision=&anything=
-  //   &redesignWhy=&bookingDetail=&logoDirection=&elseDetail=
-  //   &contentHelp=Photos&contentHelp=Writing%20the%20words
+  //   &redesignWhy=Looks%20outdated&bookingWhat=Appointments&bookingDetail=
+  //   &logoDirection=Starting%20fresh&elseDetail=&must=Online%20booking
+  //   &links=&brands=&contentReady=Some%20of%20it&contentHelp=Photos
+  //   &budget=%241%2C000%20%E2%80%93%20%242%2C500&launch=Within%201%E2%80%932%20months
+  //   &decision=Just%20me&anything=
+  //   Other answers use <name>Other params, e.g. &goalOther=...&mustOther=...
   // Aliases business_name/company, full_name/contact, site/url also work.
   // Prefill never overwrites an answer already typed or restored from a
   // saved draft — it only fills blanks — and prefilled values autosave
@@ -1552,18 +1710,21 @@
     { names: ['phone'], id: 'f-phone' },
     { names: ['website','site','url'], id: 'f-website' },
     { names: ['what','about','description'], id: 'f-what' },
-    { names: ['goal'], id: 'f-goal' },
     { names: ['customer','customers'], id: 'f-customer' },
-    { names: ['action'], id: 'f-action' },
-    { names: ['must','must_haves','mustHaves'], id: 'f-must' },
     { names: ['links'], id: 'f-links' },
     { names: ['brands'], id: 'f-brands' },
-    { names: ['launch','timeline'], id: 'f-launch' },
-    { names: ['decision','decision_maker','decisionMaker'], id: 'f-decision' },
     { names: ['anything','notes'], id: 'f-anything' },
-    { names: ['redesignWhy','redesign_why'], id: 'f-redesign-why' },
     { names: ['bookingDetail','booking_detail'], id: 'f-booking-detail' },
-    { names: ['elseDetail','else_detail'], id: 'f-else-detail' }
+    { names: ['elseDetail','else_detail'], id: 'f-else-detail' },
+    { names: ['businessTypeOther','business_type_other'], id: 'f-businessType-other' },
+    { names: ['goalOther','goal_other'], id: 'f-goal-other' },
+    { names: ['actionOther','action_other'], id: 'f-action-other' },
+    { names: ['findYouOther','find_you_other'], id: 'f-findYou-other' },
+    { names: ['redesignWhyOther','redesign_why_other'], id: 'f-redesignWhy-other' },
+    { names: ['bookingWhatOther','booking_what_other'], id: 'f-bookingWhat-other' },
+    { names: ['mustOther','must_other'], id: 'f-must-other' },
+    { names: ['launchOther','launch_other'], id: 'f-launch-other' },
+    { names: ['decisionOther','decision_other'], id: 'f-decision-other' }
   ];
   textMap.forEach(function(item){
     var v = paramFor(item.names);
@@ -1578,9 +1739,14 @@
   // Radios — set only when the group has nothing selected yet, matching
   // the option value exactly or case-insensitively.
   var radioMap = [
+    { names: ['businessType','business_type'], name: 'businessType' },
+    { names: ['goal'], name: 'goal' },
+    { names: ['action'], name: 'action' },
     { names: ['contentReady','content_ready'], name: 'contentReady' },
     { names: ['budget'], name: 'budget' },
-    { names: ['logoDirection','logo_direction'], name: 'logoDirection' }
+    { names: ['logoDirection','logo_direction'], name: 'logoDirection' },
+    { names: ['launch','timeline'], name: 'launch' },
+    { names: ['decision','decision_maker','decisionMaker'], name: 'decision' }
   ];
   radioMap.forEach(function(item){
     var v = paramFor(item.names);
@@ -1599,6 +1765,10 @@
   // Checkboxes — additive: check every option named in the link.
   var checkMap = [
     { names: ['need','needs'], name: 'need' },
+    { names: ['findYou','find_you'], name: 'findYou' },
+    { names: ['redesignWhy','redesign_why'], name: 'redesignWhy' },
+    { names: ['bookingWhat','booking_what'], name: 'bookingWhat' },
+    { names: ['must','must_haves','mustHaves'], name: 'must' },
     { names: ['contentHelp','content_help'], name: 'contentHelp' }
   ];
   checkMap.forEach(function(item){
