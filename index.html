@@ -433,8 +433,11 @@
   }
   .choice span{font-size:14.5px; line-height:1.4; font-weight:500}
   .choice:has(input:checked){border-color:var(--line); background:var(--accent-soft-2); box-shadow:inset 2px 0 0 var(--accent)}
+  /* Single-select options: stacked in a single vertical column at every
+     width, radio left of the label (same treatment as the budget options).
+     The old 3-column tile layout stacked the radio above the text, so long
+     labels wrapped to uneven tile heights. */
   .choices.single{grid-template-columns:1fr}
-  @media (min-width:561px){ .choices.single{grid-template-columns:repeat(3,1fr)} .choices.single .choice{flex-direction:column} }
   /* Budget options: stacked in a single vertical column at every width */
   .choices.budget-choices{grid-template-columns:1fr}
 
